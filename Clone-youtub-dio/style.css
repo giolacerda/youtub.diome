@@ -1,0 +1,102 @@
+body {
+    background-color: #EDEDED;
+    margin: 0;
+    padding: 0;
+
+}
+
+.container-header {
+    background-color: #FFFFFF;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+
+
+}
+
+input {
+    border: 2px solid #f0f0f0;
+    border-radius: 20px;
+    margin: 5px;
+    height: 35px;
+    width: 30%;
+    padding-left: 20px;
+}
+
+
+input.search {
+    padding-right: 30px;
+    background-image: url(./img/iconsearch.png);
+    background-repeat: no-repeat;
+    background-position: right 8px center;
+    background-size: 16px 16px;
+
+}
+
+
+input::placeholder {
+    text-indent: 20px;
+}
+
+
+.iconmenu {
+    width: 24px;
+    height: 24px;
+    
+    
+}
+
+.iconyoutube {
+    width: 90px;
+    height: 20px;
+   
+    
+}
+
+
+.iconcamera {
+    width: 24px;
+    height: 24px;
+    
+    
+}
+
+.iconsino {
+    width: 24px;
+    height: 24px;
+    margin-left: 10px;
+    
+}
+
+.perfil {
+    width: 34px;
+    height: 34px;
+    border-radius: 50%;
+  
+
+}
+
+.corpo {
+
+    margin-left: 8%;
+    margin-top: 18px;
+}
+
+@media (max-width: 600px) {
+    input {
+        width: 80%;
+        height: 40px;
+    }
+
+    .container-header {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 10px;
+    }
+
+    .iconyoutube {
+        margin-left: 0;
+    }
+}
